@@ -15,6 +15,9 @@ using System.Text;
 using System.Threading;
 using System.Windows.Forms;
 
+// Windows-DLLs nur aus System32, nie aus dem Ordner der exe: dort koennte jemand eine gleichnamige ablegen
+[assembly: DefaultDllImportSearchPaths(DllImportSearchPath.System32)]
+
 static class Win
 {
     [DllImport("user32.dll")] public static extern bool AddClipboardFormatListener(IntPtr h);
@@ -528,7 +531,7 @@ sealed class SnippetForm : DarkDialog
     public string TitleText { get { return title.Text.Trim(); } }
     public string BodyText { get { return text.Text; } }
 
-    public SnippetForm(ClipboardAddon a, Snippet s) : base("Snipshot", 20)
+    public SnippetForm(ClipboardAddon a, Snippet s) : base("Snipshot", 21.5f)
     {
         MakeLabel(a.T("Textbaustein", "Snippet", "Fragmento"), big, Ui.Text, f, f * 2, w);
         Label l = MakeLabel(a.T("Name (freiwillig)", "Name (optional)", "Nombre (opcional)"), font, Ui.Sub, f * 7 / 2, f * 3 / 2, w);
@@ -540,9 +543,10 @@ sealed class SnippetForm : DarkDialog
         text.MaxLength = 0;
         text.ScrollBars = ScrollBars.Vertical;
         Style(text, s.Text, f * 9, f * 9);
-        Button ok = MakeButton(a.T("Speichern", "Save", "Guardar"), w / 2 - bw - f / 2, f * 19, bw, bh);
+        MakeLabel(a.T("Liegt lesbar auf deinem PC. Bitte keine Passwörter.", "Stored as readable text on your PC. No passwords, please.", "Se guarda como texto legible en tu PC. No guardes contraseñas."), font, Ui.Sub, f * 37 / 2, f * 3 / 2, w);
+        Button ok = MakeButton(a.T("Speichern", "Save", "Guardar"), w / 2 - bw - f / 2, f * 41 / 2, bw, bh);
         ok.Click += delegate { if (text.Text.Trim().Length > 0) DialogResult = DialogResult.OK; else text.Focus(); };
-        CancelButton = MakeButton(a.T("Abbrechen", "Cancel", "Cancelar"), w / 2 + f / 2, f * 19, bw, bh);
+        CancelButton = MakeButton(a.T("Abbrechen", "Cancel", "Cancelar"), w / 2 + f / 2, f * 41 / 2, bw, bh);
         Shown += delegate { if (s.Text.Length > 0) title.Focus(); else text.Focus(); };
     }
 

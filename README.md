@@ -11,7 +11,7 @@
 - **Text, pictures and files.** The last 300 entries, up to 60 of them pictures. The formatting is kept; `Shift` + `Enter` pastes plain text.
 - **Search.** Just start typing.
 - **Snippets.** Keep texts you need often, under a name of your own.
-- **Stays on your PC.** The history is encrypted with your Windows account. The add-on never goes online. Snippets are a readable text file.
+- **Stays on your PC.** The history is encrypted with your Windows account. The add-on never goes online. Snippets are a readable text file, so keep passwords out of them.
 - **Skips secrets.** What password managers mark as confidential is not recorded.
 - **English, German and Spanish**, in the colours of your Snipshot theme.
 

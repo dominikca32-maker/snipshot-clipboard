@@ -11,7 +11,7 @@
 - **Textos, imágenes y archivos.** Las últimas 300 entradas, hasta 60 de ellas imágenes. Se conserva el formato; `Mayús` + `Enter` pega solo el texto.
 - **Búsqueda.** Empieza a escribir.
 - **Fragmentos.** Guarda con nombre propio los textos que usas a menudo.
-- **Se queda en tu PC.** El historial está cifrado con tu cuenta de Windows. El complemento nunca se conecta a internet. Los fragmentos son un archivo de texto legible.
+- **Se queda en tu PC.** El historial está cifrado con tu cuenta de Windows. El complemento nunca se conecta a internet. Los fragmentos son un archivo de texto legible, así que no guardes contraseñas en ellos.
 - **Omite lo secreto.** No se guarda lo que los gestores de contraseñas marcan como confidencial.
 - **Español, inglés y alemán**, con los colores de tu tema de Snipshot.
 

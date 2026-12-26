@@ -11,7 +11,7 @@
 - **Texte, Bilder und Dateien.** Die letzten 300 Einträge, davon bis zu 60 Bilder. Die Formatierung bleibt erhalten; `Umschalt` + `Enter` fügt nur den Text ein.
 - **Suche.** Einfach lostippen.
 - **Textbausteine.** Texte, die du oft brauchst, bleiben unter einem eigenen Namen.
-- **Bleibt auf deinem PC.** Der Verlauf ist mit deinem Windows-Konto verschlüsselt. Das Add-on geht nie ins Internet. Textbausteine liegen als lesbare Textdatei.
+- **Bleibt auf deinem PC.** Der Verlauf ist mit deinem Windows-Konto verschlüsselt. Das Add-on geht nie ins Internet. Textbausteine liegen als lesbare Textdatei, also bitte keine Passwörter hineinschreiben.
 - **Lässt Geheimes aus.** Was Passwortmanager als vertraulich kennzeichnen, wird nicht aufgenommen.
 - **Deutsch, Englisch und Spanisch**, in den Farben deines Snipshot-Designs.
 
