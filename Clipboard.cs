@@ -1,5 +1,5 @@
 // Addon fuer Snipshot: Verlauf der Zwischenablage mit Suche und festen Textbausteinen.
-// Vorgabe Win+V, solange das Addon laeuft, statt des Verlaufs von Windows; im Tray-Menue und in der Einrichtung aenderbar.
+// Vorgabe Win+V, solange das Addon laeuft, statt des Verlaufs von Windows; in den Einstellungen und in der Einrichtung aenderbar.
 // Der Verlauf liegt verschluesselt (Windows-Anmeldung) in Addons\Clipboard, die Textbausteine als lesbare Snippets.txt.
 // Was Passwortmanager als geheim kennzeichnen, wird nicht aufgenommen.
 using System;
@@ -170,10 +170,7 @@ public sealed class ClipboardAddon : Addon
     public override void Menu(ToolStripItemCollection items)
     {
         items.Add(T("Öffnen", "Open", "Abrir") + " (" + Host.KeyName + ")", null, delegate { if (Form == null) Toggle(); });
-        ToolStripMenuItem pause = new ToolStripMenuItem(T("Nichts mitschreiben", "Pause recording", "Pausar el registro"));
-        pause.Checked = Paused;
-        pause.Click += delegate { Host.Set("Paused", Paused ? "0" : "1"); };
-        items.Add(pause);
+        items.Add(Host.Toggle(T("Nichts mitschreiben", "Pause recording", "Pausar el registro"), Paused, delegate { Host.Set("Paused", Paused ? "0" : "1"); }));
         items.Add(T("Taste ändern …", "Change key …", "Cambiar tecla …"), null, delegate { Host.ChangeKey(); });
         items.Add(T("Verlauf leeren …", "Clear history …", "Vaciar historial …"), null, delegate { Clear(); });
     }

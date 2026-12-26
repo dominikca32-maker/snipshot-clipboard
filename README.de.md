@@ -15,7 +15,7 @@
 - **Lässt Geheimes aus.** Was Passwortmanager als vertraulich kennzeichnen, wird nicht aufgenommen.
 - **Deutsch, Englisch und Spanisch**, in den Farben deines Snipshot-Designs.
 
-Solange Snipshot läuft, öffnet `Win` + `V` diesen Verlauf statt des Verlaufs von Windows. Eine andere Taste wählst du in der Einrichtung oder im Tray-Menü.
+Solange Snipshot läuft, öffnet `Win` + `V` diesen Verlauf statt des Verlaufs von Windows. Eine andere Taste wählst du in der Einrichtung oder in den Einstellungen.
 
 ## Bekommen
 

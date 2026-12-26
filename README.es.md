@@ -15,7 +15,7 @@
 - **Omite lo secreto.** No se guarda lo que los gestores de contraseñas marcan como confidencial.
 - **Español, inglés y alemán**, con los colores de tu tema de Snipshot.
 
-Mientras Snipshot está abierto, `Win` + `V` abre este historial en lugar del de Windows. Puedes elegir otra tecla en la configuración inicial o en el menú de la bandeja.
+Mientras Snipshot está abierto, `Win` + `V` abre este historial en lugar del de Windows. Puedes elegir otra tecla en la configuración inicial o en los ajustes.
 
 ## Cómo obtenerlo
 

@@ -15,7 +15,7 @@
 - **Skips secrets.** What password managers mark as confidential is not recorded.
 - **English, German and Spanish**, in the colours of your Snipshot theme.
 
-While Snipshot is running, `Win` + `V` opens this history instead of the one built into Windows. You can pick another key in the setup or the tray menu.
+While Snipshot is running, `Win` + `V` opens this history instead of the one built into Windows. You can pick another key in the setup or the settings.
 
 ## Get it
 
