@@ -19,7 +19,7 @@ While Snipshot is running, `Win` + `V` opens this history instead of the one bui
 
 ## Get it
 
-It needs Snipshot 1.3.0 or later, which is not released yet. From that version on, tick **Clipboard history** in the setup and Snipshot downloads it for you.
+Get [Snipshot 1.3.0 or later](https://github.com/dominikca32-maker/snipshot/releases/latest). In the setup, **Clipboard history** is already ticked, and Snipshot downloads it for you when you click **Download and continue**. Later you find it in the settings under **Extras**.
 
 ## Keys
 

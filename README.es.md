@@ -19,7 +19,7 @@ Mientras Snipshot está abierto, `Win` + `V` abre este historial en lugar del de
 
 ## Cómo obtenerlo
 
-Necesita Snipshot 1.3.0 o posterior, que aún no se ha publicado. A partir de esa versión, marca **Historial del portapapeles** en la configuración inicial y Snipshot lo descarga por ti.
+Descarga [Snipshot 1.3.0 o posterior](https://github.com/dominikca32-maker/snipshot/releases/latest). En la configuración inicial, **Historial del portapapeles** ya está marcado y Snipshot lo descarga por ti al pulsar **Descargar y seguir**. Más tarde lo encuentras en los ajustes, en **Extras**.
 
 ## Teclas
 

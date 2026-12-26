@@ -19,7 +19,7 @@ Solange Snipshot läuft, öffnet `Win` + `V` diesen Verlauf statt des Verlaufs v
 
 ## Bekommen
 
-Es braucht Snipshot 1.3.0 oder neuer; diese Version ist noch nicht veröffentlicht. Ab dann hakst du in der Einrichtung **Zwischenablage-Verlauf** an, und Snipshot lädt es für dich.
+Hol dir [Snipshot 1.3.0 oder neuer](https://github.com/dominikca32-maker/snipshot/releases/latest). In der Einrichtung ist **Zwischenablage-Verlauf** schon angehakt, und Snipshot lädt es mit **Laden und weiter** für dich. Später findest du es in den Einstellungen unter **Extras**.
 
 ## Tasten
 
